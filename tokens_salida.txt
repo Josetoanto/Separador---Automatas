@@ -1,0 +1,9 @@
+Palabra | Separación | Reglas aplicadas
+--------------------------------------------
+autonomia | au-to-no-mia | Diptongo, V-C-V
+murcielago | mu-rcie-la-go | C-C, Diptongo, V-C-V
+teatro | te-atro | Hiato, Grupo Consonántico (G.C.)
+ahorro | a-ho-rro | V-C-V
+computadora | co-mpu-ta-do-ra | C-C, V-C-V
+ciencia | cie-ncia | Diptongo, C-C
+cancion | ca-ncion | C-C, Diptongo
